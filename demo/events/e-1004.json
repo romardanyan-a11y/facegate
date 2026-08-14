@@ -1,0 +1,14 @@
+{
+ "event_id": "e-1004",
+ "gate_id": "gate-2",
+ "camera_id": "cam-2b",
+ "captured_at": "2026-07-31T09:05:22Z",
+ "frame_uri": "file://demo/frames/e-1004.png",
+ "metadata": {
+  "direction": "in",
+  "illumination": "dim",
+  "head_pose_hint": "yaw_30",
+  "edge_node": "edge-gate-2",
+  "network": "online"
+ }
+}

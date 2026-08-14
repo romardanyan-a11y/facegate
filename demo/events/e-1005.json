@@ -1,0 +1,15 @@
+{
+ "event_id": "e-1005",
+ "gate_id": "gate-1",
+ "camera_id": "cam-1a",
+ "captured_at": "2026-07-31T09:11:58Z",
+ "frame_uri": "file://demo/frames/e-1005.png",
+ "metadata": {
+  "direction": "in",
+  "illumination": "normal",
+  "edge_node": "edge-gate-1",
+  "network": "offline",
+  "cache_age_minutes": 240,
+  "note": "сотрудник уволен вчера, отзыв доступа мог не доехать до edge-кеша"
+ }
+}
